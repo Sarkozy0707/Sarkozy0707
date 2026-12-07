@@ -1,31 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Volna</title>
-  <desc id="desc">Local-first P2P community messenger for Windows. Rust, egui, SQLite and WebRTC. Alpha.</desc>
+  <desc id="desc">P2P-мессенджер с локальной историей. WINDOWS / ALPHA.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10181a"/><stop offset="1" stop-color="#090d10"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ce4ce" stroke-opacity=".055"/></pattern>
+    <pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".65" fill="#e8e5df" opacity=".1"/><circle cx="10" cy="9" r=".45" fill="#e8e5df" opacity=".07"/></pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V5" stroke="#e8e5df" stroke-opacity=".2"/></pattern>
   </defs>
-  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
-  <rect x=".5" y=".5" width="1199" height="359" rx="17.5" fill="none" stroke="#8ce4ce" stroke-opacity=".22"/>
-  <path d="M0 72V18Q0 0 18 0H150" fill="none" stroke="#91e7cf" stroke-width="3"/>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="52" y="56" fill="#92b5ac" font-size="15" font-weight="600" letter-spacing="3">DESKTOP / LOCAL-FIRST</text>
-    <text x="48" y="153" fill="#f2f6f5" font-size="88" font-weight="700" letter-spacing="-4">Volna<tspan fill="#91e7cf">.</tspan></text>
-    <text x="52" y="203" fill="#c4d2ce" font-size="27">A place for your people.</text>
-    <text x="52" y="241" fill="#9baea8" font-size="20">P2P communities · text · voice · video</text>
-    <path d="M52 274H584" stroke="#34453f"/>
-    <text x="52" y="312" fill="#91e7cf" font-size="16" font-family="Consolas,monospace">RUST  /  EGUI  /  SQLITE  /  WEBRTC</text>
-  </g>
-  <g fill="none" stroke="#91e7cf">
-    <circle cx="929" cy="180" r="113" stroke-opacity=".12"/>
-    <circle cx="929" cy="180" r="85" stroke-opacity=".18"/>
-    <path d="M831 168Q856 125 881 168T931 168T981 168T1031 168" stroke-width="8" stroke-linecap="round"/>
-    <path d="M831 196Q856 153 881 196T931 196T981 196T1031 196" stroke-width="8" stroke-linecap="round" opacity=".55"/>
-    <path d="M816 180H763M1042 180H1095M929 67V37M929 293V323" stroke-opacity=".35"/>
-    <circle cx="755" cy="180" r="6" fill="#91e7cf"/>
-    <circle cx="1103" cy="180" r="6" fill="#91e7cf"/>
-  </g>
-  <rect x="1043" y="29" width="122" height="31" rx="15.5" fill="#91e7cf" fill-opacity=".1"/>
-  <text x="1104" y="50" fill="#91e7cf" text-anchor="middle" font-family="Consolas,monospace" font-size="13" letter-spacing="1">0.6 ALPHA</text>
+  <rect width="1200" height="360" rx="12" fill="#090d0f"/>
+  <rect width="1200" height="360" rx="12" fill="url(#grain)"/>
+  <rect x=".5" y=".5" width="1199" height="359" rx="11.5" fill="none" stroke="#e8e5df" stroke-opacity=".2"/>
+  <path d="M770 0H1200V65L1185 60L1170 70L1153 64L1134 75L1110 67L1091 76L1071 69L1048 78L1024 72L1006 82L982 75L960 82L939 74L915 85L890 78L869 85L850 77L825 86L804 77L785 82Z" fill="url(#hatch)"/>
+  <rect x="52" y="35" width="7" height="18" fill="#d92532"/>
+  <text x="73" y="49" fill="#b2b1ad" font-family="Consolas,monospace" font-size="15" letter-spacing="3">01 / WINDOWS / ALPHA</text>
+  <text x="48" y="157" fill="#e8e5df" font-family="Georgia,Times New Roman,serif" font-size="96" font-style="italic" letter-spacing="-4">Volna</text>
+  <path d="M53 179H269L292 175H425" stroke="#d92532" stroke-width="3"/>
+  <text x="52" y="227" fill="#e8e5df" font-family="Segoe UI,Arial,sans-serif" font-size="27">Сообщества. Переписка. Голос.</text>
+  <text x="52" y="264" fill="#aaa9a5" font-family="Segoe UI,Arial,sans-serif" font-size="21">P2P-мессенджер с локальной историей</text>
+  <path d="M52 291H665" stroke="#e8e5df" stroke-opacity=".18"/>
+  <text x="52" y="325" fill="#b7b6b2" font-family="Consolas,monospace" font-size="15" letter-spacing="1">RUST  /  EGUI  /  SQLITE  /  WEBRTC</text>
+  <g fill="none" stroke-linecap="round">
+  <circle cx="945" cy="180" r="109" stroke="#e8e5df" stroke-opacity=".14"/>
+  <circle cx="945" cy="180" r="132" stroke="#e8e5df" stroke-opacity=".07" stroke-dasharray="1 7"/>
+  <path d="M825 164Q855 116 885 164T945 164T1005 164T1065 164" stroke="#e8e5df" stroke-width="8"/>
+  <path d="M825 202Q855 154 885 202T945 202T1005 202T1065 202" stroke="#d92532" stroke-width="8"/>
+  <path d="M784 180H806M1085 180H1107M945 29V49M945 311V331" stroke="#e8e5df" stroke-opacity=".4"/>
+</g>
+  <path d="M1167 295L1147 336M1180 295L1160 336" stroke="#d92532" stroke-width="5"/>
 </svg>
