@@ -30,3 +30,12 @@ P2P-мессенджер для Windows: сообщества, текстовы�
 [Открыть Keyflow](https://keyflow-delta.vercel.app/) · [Исходный код](https://github.com/Sarkozy0707/keyflow) · [Локальный запуск](https://github.com/Sarkozy0707/keyflow#локальный-запуск)
 
 <sub>Работает в браузере. Прогресс хранится локально; серверная база данных не требуется.</sub>
+
+## Языки и инструменты
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1100px)" srcset="./assets/dust-profile/technologies-mobile-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/dust-profile/technologies-wide-still.png">
+  <source media="(max-width: 1100px)" srcset="./assets/dust-profile/technologies-mobile.webp">
+  <img src="./assets/dust-profile/technologies-wide.webp" width="100%" alt="TypeScript, Python, JavaScript, SQL, React, Next.js, Tailwind CSS, Node.js, PostgreSQL, SQLite, Drizzle ORM, Docker, Vite, Electron, Cloudflare">
+</picture>
